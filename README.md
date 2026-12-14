@@ -22,7 +22,7 @@ is one of: *known value* (already published, reproduced here), *new value*,
 (prior art not yet checked; no novelty claimed).
 
 <!-- BEGIN GENERATED: deposits -->
-26 records: 26 deposited. Claims: 17 known value, 6 new value, 2 new classification, 1 correction.
+38 records: 26 deposited, 12 candidate. Claims: 17 known value, 14 new value, 2 new classification, 1 correction, 4 unassessed.
 
 | Record | Invariant | n | Edges | Claim | House of Graphs | Status |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -52,6 +52,18 @@ is one of: *known value* (already published, reproduced here), *new value*,
 | [z-10-10-3-4](docs/graphs/z-10-10-3-4.md) | z(10,10;3,4)=66 | 20 | 66 | new value | [56650](https://houseofgraphs.org/graphs/56650) | deposited |
 | [z-9-10-3-4](docs/graphs/z-9-10-3-4.md) | z(9,10;3,4)=60 | 19 | 60 | new value | [56652](https://houseofgraphs.org/graphs/56652) | deposited |
 | [z-9-11-3-4](docs/graphs/z-9-11-3-4.md) | z(9,11;3,4)=66 | 20 | 66 | new value | [56651](https://houseofgraphs.org/graphs/56651) | deposited |
+| [z-12-13-3-4](docs/graphs/z-12-13-3-4.md) | z(12,13;3,4)=96 | 25 | 96 | new value |  | candidate |
+| [sat-c7-n8](docs/graphs/sat-c7-n8.md) | sat(8,C7)=10 | 8 | 10 | unassessed |  | candidate |
+| [sat-c7-n9](docs/graphs/sat-c7-n9.md) | sat(9,C7)=12 | 9 | 12 | unassessed |  | candidate |
+| [sat-c7-n9-class2](docs/graphs/sat-c7-n9-class2.md) | sat(9,C7)=12 | 9 | 12 | unassessed |  | candidate |
+| [sat-c7-n9-class3](docs/graphs/sat-c7-n9-class3.md) | sat(9,C7)=12 | 9 | 12 | unassessed |  | candidate |
+| [sat-c7-n10](docs/graphs/sat-c7-n10.md) | sat(10,C7)=13 | 10 | 13 | new value |  | candidate |
+| [sat-c7-n10-class2](docs/graphs/sat-c7-n10-class2.md) | sat(10,C7)=13 | 10 | 13 | new value |  | candidate |
+| [sat-c7-n10-class3](docs/graphs/sat-c7-n10-class3.md) | sat(10,C7)=13 | 10 | 13 | new value |  | candidate |
+| [sat-c7-n10-class4](docs/graphs/sat-c7-n10-class4.md) | sat(10,C7)=13 | 10 | 13 | new value |  | candidate |
+| [sat-c7-n10-class5](docs/graphs/sat-c7-n10-class5.md) | sat(10,C7)=13 | 10 | 13 | new value |  | candidate |
+| [sat-c7-n11](docs/graphs/sat-c7-n11.md) | sat(11,C7)=14 | 11 | 14 | new value |  | candidate |
+| [sat-c7-n12](docs/graphs/sat-c7-n12.md) | sat(12,C7)=16 | 12 | 16 | new value |  | candidate |
 <!-- END GENERATED: deposits -->
 
 Some witnesses were submitted as new graphs; others matched existing
