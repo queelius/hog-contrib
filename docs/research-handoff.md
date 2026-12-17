@@ -4,7 +4,9 @@ Adopted 2026-10-17. `hog-contrib` maintains the deposit lifecycle and checks
 the exact witness being deposited. `open-problems` maintains the supporting
 mathematics, research implementation, exhaustive runs, full families, and papers.
 Sequence work belongs in `oeis`. The shared
-[ownership guide](../../open-problems/docs/repository-roles.md) defines these boundaries.
+[ownership guide](../../../../archived/open-problems/docs/repository-roles.md) defines these boundaries.
+Since 2026-10-31, `open-problems` is a read-only archive and new supporting
+mathematics goes to `math-research`.
 
 The ledger's central index record is `hog-witness-ledger` in
 [research-records](https://github.com/queelius/research-records/tree/main/records/hog-witness-ledger).

@@ -8,15 +8,17 @@ families; C6 is one family among several.
 ## Research ownership
 
 This repo owns the deposit registry, witness files, receipts for external
-actions, and independent graph-property checks. Proofs, exhaustive searches,
-complete minimum families and manuscripts remain in `../open-problems`;
-sequence work is in `../oeis`. Read `docs/research-handoff.md` and
-`../open-problems/docs/repository-roles.md`.
+actions, and independent graph-property checks. New proofs, exhaustive
+searches, complete minimum families and manuscripts belong in
+`../../private/math-research`; sequence work is in `../oeis`. Earlier work stays
+in the read-only `open-problems` archive at `../../../archived/open-problems`,
+retired on 2026-10-31. Read `docs/research-handoff.md` and the archive's
+`docs/repository-roles.md`.
 
-C6 evidence is on open-problems `master` (the `work/c6-contributions` worktree
+C6 evidence is on the archived open-problems `master` (the `work/c6-contributions` worktree
 was merged and retired 2026-10-21). C6 research is paused, maintenance only;
 start from `docs/history/2026-10-21-c6-maintenance.md` for branch pointers and
-the review boundary, and `../open-problems/docs/c6-current-status.md` before
+the review boundary, and `../../../archived/open-problems/docs/c6-current-status.md` before
 any C6 research. Do not resume historical sessions or searches from old logs.
 
 ## Commands
